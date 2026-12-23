@@ -21,6 +21,9 @@
   <a href="https://gptimage2.asia/" target="_blank">GPT Image 2 官网</a> |
   <a href="https://github.com/xianyu110/sora" target="_blank">Sora Web 应用</a> |
   <a href="https://github.com/xianyu110/grok-task" target="_blank">Grok 自动化任务平台</a>
+- 🔑 API 服务：
+  <a href="https://tryallapi.com" target="_blank">TryAllAPI</a>（一个 Key 调用 GPT-6.3 Astra / Claude Opus 5.6 / Gemini 等 278 个模型，OpenAI 兼容） |
+  <a href="https://xianyu110.github.io/tryallapi-hub/" target="_blank">278 个模型实测汇总</a>
 - ⭐️ 内容分享：
   <a href="https://upload.maynor1024.live/file/1773461955906_qrcode_for_gh_c749803541de_1280.jpg" target="_blank">公众号 MaynorAI</a> |
   <a href="https://blog.csdn.net/xianyu120" target="_blank">CSDN</a> |
