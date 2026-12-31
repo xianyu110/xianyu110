@@ -1,6 +1,6 @@
 ## 我是 Maynor 👋
 
-您好呀，我是一名 AI 编程工具实践者 + 全栈开发者 + 中文教程作者：
+您好呀，我是 Maynor（xianyu110）——AI 编程实践者 & 中文教程作者，《OpenClaw 超级个体实操手册》作者，公众号【MaynorAI编程出海】主理人。专注 OpenClaw / Codex / Claude Code 中文教程与 AI 工具实战：
 
 - 👨‍💻 长期关注 AI Coding、AI 图片生成、开发者工具和全栈 Web 应用
 - ✍️ 喜欢把复杂的新工具整理成中文教程、实战案例和可直接复用的项目模板
